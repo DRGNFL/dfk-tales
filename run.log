@@ -1,0 +1,13 @@
+[0.0m] state: block 102269021, 24749 heroes, nodes 4
+[0.0m] transfers: blocks 102269022 → 102312869 (43848 blocks)
+[0.0m] transfers: 733 read in 5 calls, now at block 102312869 of 102312869
+[0.0m] scores: 733 heroes to read
+[0.1m] scores: 733 read, 0 unreadable, 0 left for the next run
+[0.1m] wallets: 3 new addresses to check
+[0.1m] names: 34 asked; found {"Harmony":4}; errors {} {}
+[0.1m] working class: gardening 5781, Enchanting 5841, Goldsmithing 6077, Tailoring 5809, Blacksmithing 5917, Leatherworking 5975, mining 6233, Woodworking 5973, foraging 6856, Armorsmithing 5824, fishing 6610, Alchemy 5800; 0 heroes not read yet
+[0.1m] ranking: 132 legions, 25480 heroes; 2 contracts hold 2; 0 in the Tavern; 0 not scored yet
+[0.1m] check 0x1317…2442: 2159 here, 2159 by the Legion Viewer's reading OK
+[0.1m] check 0xdb33…3d9f: 1881 here, 1881 by the Legion Viewer's reading OK
+[0.1m] check 0xf76f…c241: 1083 here, 1083 by the Legion Viewer's reading OK
+[0.1m] nodes: api.avax.network 1 fails, avalanche-c-chain-rpc.publicnode.com 0 fails, avax.meowrpc.com 0 fails, 1rpc.io 0 fails
